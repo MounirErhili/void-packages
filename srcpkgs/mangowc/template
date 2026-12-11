@@ -1,7 +1,7 @@
 # Template file for 'mangowc'
 pkgname=mangowc
-version=0.19.7
-revision=2
+version=0.19.13
+revision=1
 conf_files="/etc/mango/config.conf"
 build_style=meson
 configure_args="-Dxwayland=enabled"
@@ -13,4 +13,4 @@ license="GPL-3.0-or-later"
 homepage="https://github.com/mangowm/mango"
 changelog="https://github.com/mangowm/mango/releases"
 distfiles="https://github.com/mangowm/mango/archive/refs/tags/${version}.tar.gz"
-checksum=dfaa9eca183381749c410931413a3c5c6f82f7d7ba662d20015c18c509fbd84c
+checksum=b6c9fc5a187a7cf25a849c8e8bf18f67546045eab7714ed63ab597bbc8daf29c
